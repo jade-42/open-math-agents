@@ -1,0 +1,7 @@
+Every prefix from 31,957 through 10,000,000,000 passed the direct g(n) = pi(n) + 64 check.
+The run resumed at 9,250,000,000 and reproduced the earlier 9,300,000,000 milestone.
+The independent dense sieve and sorted-vector calculation matched at every prefix through 10,000,000.
+Earlier run agreed at 59 shared milestones through 5,000,000,000.
+primecount agreed at all 109 milestones through 10,000,000,000.
+All available OEIS A365474 values through 10^9 agreed.
+g(10,000,000,000) = 455,052,575, pi(10,000,000,000) = 455,052,511.
